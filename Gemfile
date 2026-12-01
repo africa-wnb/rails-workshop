@@ -24,3 +24,5 @@ gem "puma", ">= 5.0"
 gem 'bootsnap', '>= 1.4.4', require: false
 
 gem 'importmap-rails'
+# json 3.x removed the quirks_mode keyword that ActiveSupport 7.1 passes to JSON.generate
+gem "json", "~> 2.7"
